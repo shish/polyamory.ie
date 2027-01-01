@@ -1,4 +1,4 @@
-FROM ghcr.io/gohugoio/hugo:v0.171.0 AS build
+FROM ghcr.io/gohugoio/hugo:v0.174.0 AS build
 USER root
 RUN apk add graphviz
 WORKDIR /src
